@@ -171,7 +171,7 @@ export default function MainPage() {
         showToast("전송 실패. 잠시 후 다시 시도해주세요.");
       }
     } catch { 
-      showToast("통신 오류가 발생했습니다. 전화로 1533-2151 문의 부탁드립니다."); 
+      showToast("통신 오류가 발생했습니다. 전화로 1800-3357 문의 부탁드립니다."); 
     } finally {
       setIsSubmitting(false);
     }
@@ -200,11 +200,11 @@ export default function MainPage() {
       </div>
 
       {/* 2. 긴급 공지 탑 바 */}
-      <div className={`fixed top-0 left-0 w-full h-10 bg-[#00b3b5] z-[100] flex items-center justify-center cursor-pointer hover:bg-[#009da0] transition-transform duration-500 ease-out px-2 ${isScrolled ? "-translate-y-full" : "translate-y-0"}`} onClick={() => window.location.href='tel:15332151'}>
+      <div className={`fixed top-0 left-0 w-full h-10 bg-[#00b3b5] z-[100] flex items-center justify-center cursor-pointer hover:bg-[#009da0] transition-transform duration-500 ease-out px-2 ${isScrolled ? "-translate-y-full" : "translate-y-0"}`} onClick={() => window.location.href='tel:1800-3357'}>
         <p className="text-[#e6f9f9] text-[10px] sm:text-xs md:text-sm font-black tracking-widest flex items-center gap-1 sm:gap-2">
           <span className="animate-pulse">🚨</span>
           [마감 임박] 전층/반층  특별 분양중! 즉시 전화상담 
-          <span className="underline underline-offset-2">1533-2151</span>
+          <span className="underline underline-offset-2">1800-3357</span>
         </p>
       </div>
 
@@ -242,12 +242,12 @@ export default function MainPage() {
           </nav>
 
           <div className="flex items-center space-x-4 sm:space-x-6 lg:space-x-10 z-50">
-            <a href="tel:15332151" className="hidden md:flex items-center gap-3 group cursor-pointer relative" aria-label="전화 상담 연결">
+            <a href="tel:1800-3357" className="hidden md:flex items-center gap-3 group cursor-pointer relative" aria-label="전화 상담 연결">
               <div className="w-12 h-12 rounded-full border border-[#00b3b5]/50 bg-[#004445]/50 backdrop-blur-sm flex items-center justify-center group-hover:bg-[#00b3b5] transition-all duration-500">
                 <svg className="w-5 h-5 text-[#e6f9f9] group-hover:text-[#001717] transition-colors animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
               </div>
               <span className="text-[#e6f9f9] font-black text-xl xl:text-2xl tracking-wider group-hover:text-[#00b3b5] transition-colors duration-300">
-                1533-2151
+               1800-3357
               </span>
             </a>
 
@@ -285,16 +285,16 @@ export default function MainPage() {
               </div>
             </div>
           ))}
-          <a href="tel:15332151" className="mt-6 sm:mt-8 flex items-center justify-center gap-3 sm:gap-4 text-[#002223] bg-[#00b3b5] py-4 sm:py-6 rounded-2xl text-2xl sm:text-3xl font-black shadow-[0_10px_30px_rgba(0,179,181,0.4)]" style={{ transitionDelay: '0.5s', transform: isMobileMenuOpen ? 'translateY(0)' : 'translateY(40px)', opacity: isMobileMenuOpen ? 1 : 0 }}>
+          <a href="tel:1800-33571" className="mt-6 sm:mt-8 flex items-center justify-center gap-3 sm:gap-4 text-[#002223] bg-[#00b3b5] py-4 sm:py-6 rounded-2xl text-2xl sm:text-3xl font-black shadow-[0_10px_30px_rgba(0,179,181,0.4)]" style={{ transitionDelay: '0.5s', transform: isMobileMenuOpen ? 'translateY(0)' : 'translateY(40px)', opacity: isMobileMenuOpen ? 1 : 0 }}>
             <svg className="w-6 h-6 sm:w-8 sm:h-8 animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-            1533-2151
+            1800-3357
           </a>
         </nav>
       </div>
 
       {/* 6. 우측 플로팅 버튼 (UX) */}
       <div className="hidden lg:flex fixed right-8 top-1/2 -translate-y-1/2 flex-col gap-4 z-[90]">
-        <a href="tel:15332151" className="w-16 h-16 bg-[#002223]/90 backdrop-blur-xl border border-[#00888a] rounded-full flex flex-col items-center justify-center text-[#e6f9f9] hover:bg-[#00b3b5] hover:text-[#e6f9f9] hover:scale-110 hover:shadow-[0_10px_30px_rgba(0,179,181,0.6)] transition-all duration-300 group">
+        <a href="tel:1800-3357" className="w-16 h-16 bg-[#002223]/90 backdrop-blur-xl border border-[#00888a] rounded-full flex flex-col items-center justify-center text-[#e6f9f9] hover:bg-[#00b3b5] hover:text-[#e6f9f9] hover:scale-110 hover:shadow-[0_10px_30px_rgba(0,179,181,0.6)] transition-all duration-300 group">
           <svg className="w-6 h-6 mb-1 group-hover:animate-vibrate text-[#00b3b5] group-hover:text-[#e6f9f9]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
           <span className="text-[10px] font-bold">전화문의</span>
         </a>
@@ -354,7 +354,7 @@ export default function MainPage() {
                   <a href="#contact" className="relative flex items-center justify-center px-6 py-3 sm:px-10 sm:py-4 bg-[#e6f9f9] text-[#002223] font-black text-xs sm:text-sm md:text-base w-full sm:w-auto rounded-full overflow-hidden group shadow-[0_10px_30px_rgba(0,179,181,0.3)] hover:bg-[#00b3b5] hover:text-[#e6f9f9] transition-all hover:-translate-y-1 tracking-widest">
                     <span className="relative z-20">특별분양건 상담</span>
                   </a>
-                  <a href="tel:15332151" className="relative flex items-center justify-center px-6 py-3 sm:px-10 sm:py-4 bg-transparent border border-[#00888a] text-[#e6f9f9] font-black text-xs sm:text-sm md:text-base w-full sm:w-auto rounded-full overflow-hidden group hover:border-[#00b3b5] hover:bg-[#00b3b5]/10 transition-all hover:-translate-y-1 tracking-widest">
+                  <a href="tel:1800-3357" className="relative flex items-center justify-center px-6 py-3 sm:px-10 sm:py-4 bg-transparent border border-[#00888a] text-[#e6f9f9] font-black text-xs sm:text-sm md:text-base w-full sm:w-auto rounded-full overflow-hidden group hover:border-[#00b3b5] hover:bg-[#00b3b5]/10 transition-all hover:-translate-y-1 tracking-widest">
                     <span className="relative z-10 flex items-center gap-2 sm:gap-3 group-hover:text-[#00b3b5] transition-colors">
                       분양홍보관 문의
                       <svg className="w-3 h-3 sm:w-4 sm:h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
@@ -439,7 +439,7 @@ export default function MainPage() {
                 </div>
               ))}
             </div>
-            <a href="tel:15332151" className="inline-flex items-center gap-2 sm:gap-3 mt-8 sm:mt-10 text-[#00b3b5] text-sm sm:text-base font-bold hover:text-[#004445] transition-colors group">
+            <a href="tel:1800-3357" className="inline-flex items-center gap-2 sm:gap-3 mt-8 sm:mt-10 text-[#00b3b5] text-sm sm:text-base font-bold hover:text-[#004445] transition-colors group">
               <span className="underline underline-offset-4">평수 및 잔여호실 유선 문의하기</span>
               <svg className="w-4 h-4 sm:w-5 sm:h-5 transform group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
             </a>
@@ -569,11 +569,11 @@ export default function MainPage() {
               가장 좋은 호실은 가장 먼저 마감됩니다.<br/>아래 양식을 남겨주시면 전문 상담사가 상세 분양가 및 정책자금 혜택을 즉시 안내해 드립니다.
             </p>
             
-            <a href="tel:15332151" aria-label="전화 걸기" className="block p-6 sm:p-10 bg-[#f2fcfc] rounded-2xl sm:rounded-3xl border border-[#bfeaea] w-full group hover:bg-[#00b3b5] hover:border-[#00b3b5] hover:-translate-y-2 transition-all duration-500 shadow-xl hover:shadow-2xl relative overflow-hidden">
+            <a href="tel:1800-3357" aria-label="전화 걸기" className="block p-6 sm:p-10 bg-[#f2fcfc] rounded-2xl sm:rounded-3xl border border-[#bfeaea] w-full group hover:bg-[#00b3b5] hover:border-[#00b3b5] hover:-translate-y-2 transition-all duration-500 shadow-xl hover:shadow-2xl relative overflow-hidden">
               <div className="absolute top-0 right-0 w-24 h-24 sm:w-32 sm:h-32 bg-[#00b3b5]/5 rounded-full blur-2xl group-hover:bg-[#00b3b5]/10 transition-colors"></div>
               <span className="block text-[#00b3b5] text-xs sm:text-sm font-bold tracking-widest mb-2 sm:mb-3 group-hover:text-[#e6f9f9] transition-colors">직통 전화 (클릭 시 통화 연결)</span>
               <div className="text-3xl sm:text-4xl md:text-5xl font-black text-[#004445] group-hover:text-[#e6f9f9] transition-colors flex items-center gap-3 sm:gap-4">
-                1533-2151
+                1800-3357
                 <div className="w-10 h-10 sm:w-14 sm:h-14 rounded-full bg-[#004445]/10 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 bg-[#00888a]/50">
                   <svg className="w-5 h-5 sm:w-7 sm:h-7 text-[#e6f9f9]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
                 </div>
@@ -672,8 +672,8 @@ export default function MainPage() {
             </button>
             <div className="text-[#e6f9f9] flex flex-row items-center gap-3 sm:gap-4 mt-1 sm:mt-2">
               <span className="font-bold tracking-widest text-[10px] sm:text-[12px] text-[#00b3b5] border border-[#00b3b5] px-2 py-0.5 sm:px-3 sm:py-1 rounded-sm">전화상담</span>
-              <a href="tel:15332151" className="font-black text-2xl sm:text-3xl tracking-tighter hover:text-[#00b3b5] transition-colors">
-                1533-2151
+              <a href="tel:1800-3357" className="font-black text-2xl sm:text-3xl tracking-tighter hover:text-[#00b3b5] transition-colors">
+               1800-3357
               </a>
             </div>
             <p className="text-[10px] sm:text-xs text-[#80dfdf]/80 font-bold tracking-widest">상담시간: 09:00 ~ 18:00 (연중무휴)</p>
@@ -692,7 +692,7 @@ export default function MainPage() {
 
       {/* 13. 모바일 하단 액션 바 */}
       <div className="md:hidden fixed bottom-0 left-0 right-0 bg-[#002223]/95 backdrop-blur-lg border-t border-[#00888a] z-[100] flex h-16 sm:h-20 pb-safe shadow-[0_-10px_30px_rgba(0,34,35,0.6)]">
-        <a href="tel:15332151" className="flex-1 flex justify-center items-center gap-2 sm:gap-3 text-[#e6f9f9] font-bold text-base sm:text-lg bg-transparent active:bg-[#004445] transition-colors relative group">
+        <a href="tel:1800-3357" className="flex-1 flex justify-center items-center gap-2 sm:gap-3 text-[#e6f9f9] font-bold text-base sm:text-lg bg-transparent active:bg-[#004445] transition-colors relative group">
           <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-[#00b3b5]/20 flex items-center justify-center group-active:bg-[#00b3b5]">
             <svg className="w-4 h-4 sm:w-5 sm:h-5 text-[#00b3b5] group-active:text-[#002223] animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
           </div>
